@@ -12,14 +12,6 @@ You will need some template files to make this work. Defaults are provided in th
 
 
 
-Advanced Options
-=================
-- `-r / --recipe_template RECIPE_TEMPLATE` allows you to specify an alternate recipe template file (default behavior is to use the one in the current working directory specified in the preference `Default_Recipe_Template`, which is provided as `RecipeTemplate.xml` May not be used with `-s`.
-- `-s / ---from_scratch` Do not use a recipe template. Creates a recipe file from scratch. May not be used with `-r`.
-- `-a / --auto` Speed up recipe creation even more! Automatically chooses default values whenever possible, only prompting you when there isn't one.
-- `-d / --dest DEST_FOLDER` Specify a destination folder to which to write the recipe. Defaults to current directory.
-- `-p / --package_only` Will create a package-only recipe instead of a normal one, designed only to upload the package and create a package object. These types of recipe will produce no policy or smart group. It uses the `RecipeTemplate-package-only.plist` template in the `Templates` directory, and the recipe and identifier will be `.jss-upload` instead of `.jss`, to avoid confusion in case you publish your recipes.
-
 Preferences
 ===========
 JSSRecipeCreator uses a preference file located at `~/Library/Preferences/com.github.jssimporter.JSSRecipeCreator.plist` to store all of its default preferences. If this file is missing, one will be populated with the default values for you. You can edit these values to match your organization's needs, and the keys are all pretty self-explanatory.
