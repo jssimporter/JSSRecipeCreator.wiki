@@ -7,3 +7,5 @@ It has `python-jss` as a dependency, although if you're worried about making `.j
 
 Contents
 --------
+
+1. [Usage](Usage)
