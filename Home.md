@@ -9,3 +9,12 @@ Contents
 --------
 
 1. [Usage](1.-Usage)
+2. [Advanced Options](2.-Advanced-Options)
+3. [Preferences](3.-Preferences)
+4. [Templates](4.-Templates)
+5. [Package-only Recipe Creation](5.-Package-only-Recipe-Creation)
+6. [Advanced Recipe Creation](6.-Advanced-Recipe-Creation)
+
+Acknowledgements
+----------------
+JSSRecipeCreator was the construct of [Shea Craig](https://github.com/sheagcraig), who sadly for us no longer works in a Jamf environment.
