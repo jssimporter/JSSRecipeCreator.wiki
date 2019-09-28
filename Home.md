@@ -8,4 +8,4 @@ It has `python-jss` as a dependency, although if you're worried about making `.j
 Contents
 --------
 
-1. [Usage](1. Usage)
+1. [Usage](1.%20Usage)
